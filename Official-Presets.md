@@ -1,0 +1,13 @@
+Below are some official Better Caves presets for those who want some options to choose from without having to tweak the config themselves. To use a preset, simply copy the contents of the folder and place it in your minecraft `config` directory.
+
+Presets are for v2.0+ only.
+
+## Presets [1.12.2]
+[Default with Nether](https://github.com/yungnickyoung/YUNGs-Better-Caves/tree/1.12.2/presets/default-with-nether)  
+Default Better Caves settings in the overworld and Nether, with some tweaks for the Nether (such as removing water regions and overriding surface detection).
+
+[Vanilla+](https://github.com/yungnickyoung/YUNGs-Better-Caves/tree/1.12.2/presets/vanilla-plus)  
+Vanilla-style caves, but just a little bit better. Includes water regions and increased vanilla cave frequency. For those looking for a more authentic Minecraft experience.
+
+[Vanilla+ with Caverns](https://github.com/yungnickyoung/YUNGs-Better-Caves/tree/1.12.2/presets/vanilla-plus-with-caverns)  
+Same deal as Vanilla+, but with some toned-down caverns.
