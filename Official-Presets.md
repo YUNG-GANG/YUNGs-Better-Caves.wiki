@@ -7,7 +7,7 @@ Presets are for v2.0+ only.
 Default Better Caves settings in the overworld and Nether, with some tweaks for the Nether (such as removing water regions and overriding surface detection).
 
 [Vanilla+](https://github.com/yungnickyoung/YUNGs-Better-Caves/tree/1.12.2/presets/vanilla-plus)  
-Vanilla-style caves, but just a little bit better. Includes water regions and increased vanilla cave frequency. For those looking for a more authentic Minecraft experience.
+Vanilla-style caves, but just a little bit better. Includes water regions, flooded caves & ravines, and increased vanilla cave frequency. For those looking for a more authentic Minecraft experience.
 
 [Vanilla+ with Caverns](https://github.com/yungnickyoung/YUNGs-Better-Caves/tree/1.12.2/presets/vanilla-plus-with-caverns)  
 Same deal as Vanilla+, but with some toned-down caverns.
