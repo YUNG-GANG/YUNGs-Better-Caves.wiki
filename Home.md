@@ -1,4 +1,4 @@
-Welcome to the YUNG's Better Caves wiki!
+Welcome to the **YUNG's Better Caves** wiki!
 
 This wiki is meant to provide complete, comprehensive changelogs as well as clarifications for the more complex parts of the mod so you can get the most out of your configuration.
 
