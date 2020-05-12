@@ -2,7 +2,6 @@ Welcome to the **YUNG's Better Caves** wiki!
 
 This wiki is meant to provide complete, comprehensive changelogs as well as clarifications for the more complex parts of the mod so you can get the most out of your configuration.
 
-The information in this wiki will only describe Better Caves v2.0 and up.  
-v2.0 is currently out for 1.12.2 and 1.14.4.  
-1.15.2 will be released soon!
+Better Caves is currently available for Forge on 1.12.2, 1.14.4, and 1.15.2.  
+Major future versions of Minecraft are planned to have support.
 
